@@ -1,27 +1,232 @@
 <!doctype html>
-<html lang="ko">
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Akagi Universe Apps Support</title>
-<style>body{font-family:-apple-system,BlinkMacSystemFont,sans-serif;max-width:780px;margin:40px auto;padding:0 20px;line-height:1.7;color:#111}a{color:#0a66c2}li{margin:10px 0}</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Akagi Universe iOS Apps Support</title>
+  <link rel="stylesheet" href="./assets/site.css">
 </head>
-<body>
-<h1>Akagi Universe iOS Apps Support</h1>
-<p>문의 / Contact: <a href="mailto:akagiuniverse@gmail.com">akagiuniverse@gmail.com</a></p>
-<ul>
-<li><a href='./mosaic/'><strong>아카기 모자이크</strong> (Akagi Mosaic)</a> — 얼굴·번호판·개인정보 자동 모자이크 및 EXIF 위치정보 제거 (<a href='./mosaic/privacy.html'>개인정보 처리방침</a>)</li>
-<li><a href='./cleaner/'><strong>아카기 클리너</strong> (Akagi Cleaner)</a> — 사진 스와이프 정리, 유사 사진 묶음 및 동영상 오프라인 압축 (<a href='./cleaner/privacy.html'>개인정보 처리방침</a>)</li>
-<li><a href='./pdf/'><strong>아카기 PDF</strong> (Akagi PDF)</a> — 500페이지 이상 대용량 오프라인 PDF 합치기·분할·압축·영구 마스킹·OCR (<a href='./pdf/privacy.html'>개인정보 처리방침</a>)</li>
-<li><a href='./voice/'><strong>아카기 보이스</strong> (Akagi Voice)</a> — 백그라운드 녹음 및 온디바이스 오프라인 받아쓰기·TXT/SRT/PDF 내보내기 (<a href='./voice/privacy.html'>개인정보 처리방침</a>)</li>
-<li><a href='./decibel/'><strong>아카기 데시벨</strong> (Akagi Decibel)</a> — 실시간 소음 측정기 및 층간소음 증빙 PDF·CSV 리포트 (<a href='./decibel/privacy.html'>개인정보 처리방침</a>)</li>
-<li><a href='./metronome/'><strong>아카기 메트로놈</strong> (Akagi Metronome)</a> — 초저지연 메트로놈, 크로매틱 악기 튜너 및 세트 리스트 (<a href='./metronome/privacy.html'>개인정보 처리방침</a>)</li>
-<li><a href='./whitenoise/'><strong>아카기 화이트노이즈</strong> (Akagi WhiteNoise)</a> — 6레이어 실시간 합성 백색소음·환경음 믹서 및 취침 타이머 (<a href='./whitenoise/privacy.html'>개인정보 처리방침</a>)</li>
-<li><a href='./shift/'><strong>아카기 교대달력</strong> (Akagi Shift)</a> — 3교대·격일 근무 달력, 자동 알람 및 애플 캘린더 내보내기 (<a href='./shift/privacy.html'>개인정보 처리방침</a>)</li>
-<li><a href='./subtitle/'><strong>아카기 자막</strong> (Akagi Subtitle)</a> — SRT·WebVTT 밀리초 일괄 싱크 이동, FPS 보정 및 인코딩 복구 (<a href='./subtitle/privacy.html'>개인정보 처리방침</a>)</li>
-<li><a href='./comic/'><strong>아카기 코믹</strong> (Akagi Comic)</a> — CBZ·ZIP·TXT 로컬 만화·소설 뷰어, 양면 분할 및 웹툰 스크롤 (<a href='./comic/privacy.html'>개인정보 처리방침</a>)</li>
-<li><a href='./gif/'><strong>아카기 GIF</strong> (Akagi GIF)</a> — 동영상·사진 GIF 변환, 목표 용량 자동 맞춤 및 부메랑 (<a href='./gif/privacy.html'>개인정보 처리방침</a>)</li>
-</ul>
-<p style="color:#6b7280;font-size:13px">© 2026 Akagi Universe</p>
+<body data-page="root">
+  <div class="wrap">
+    <header class="site-header">
+      <a class="brand-link" id="brand-link" href="./">Akagi Universe</a>
+      <div class="lang-control" id="lang-control" hidden>
+        <label class="lang-label" id="lang-label" for="lang-select">Language</label>
+        <select class="lang-select" id="lang-select" aria-labelledby="lang-label">
+          <option value="en">English</option>
+          <option value="ko">한국어</option>
+          <option value="ja">日本語</option>
+          <option value="zh-Hant">繁體中文</option>
+          <option value="es">Español</option>
+          <option value="fr">Français</option>
+          <option value="de">Deutsch</option>
+          <option value="pt-BR">Português (Brasil)</option>
+          <option value="it">Italiano</option>
+          <option value="vi">Tiếng Việt</option>
+          <option value="th">ไทย</option>
+          <option value="id">Bahasa Indonesia</option>
+        </select>
+      </div>
+    </header>
+
+    <main id="app-content">
+    <section lang="en">
+      <h1>Akagi Universe iOS Apps Support</h1>
+      <p class="lead">Official support and privacy information for the Akagi Universe iOS app series.</p>
+      <p><strong>Contact:</strong> <a href="mailto:akagiuniverse@gmail.com">akagiuniverse@gmail.com</a></p>
+      <ul class="app-list">
+      <li class="app-item">
+        <a class="app-item-title" href="./mosaic/">Akagi Mosaic</a>
+        <p class="app-item-desc">Automatic face, license plate, and sensitive info blurring with EXIF location removal.</p>
+        <div class="nav-links">
+          <a href="./mosaic/">Support</a>
+          <a href="./mosaic/privacy.html">Privacy Policy</a>
+        </div>
+      </li>
+      <li class="app-item">
+        <a class="app-item-title" href="./cleaner/">Akagi Cleaner</a>
+        <p class="app-item-desc">Swipe photo cleanup, similar photo grouping, and offline video compression.</p>
+        <div class="nav-links">
+          <a href="./cleaner/">Support</a>
+          <a href="./cleaner/privacy.html">Privacy Policy</a>
+        </div>
+      </li>
+      <li class="app-item">
+        <a class="app-item-title" href="./pdf/">Akagi PDF</a>
+        <p class="app-item-desc">Offline merging, splitting, compression, permanent redaction, and OCR for large 500+ page PDFs.</p>
+        <div class="nav-links">
+          <a href="./pdf/">Support</a>
+          <a href="./pdf/privacy.html">Privacy Policy</a>
+        </div>
+      </li>
+      <li class="app-item">
+        <a class="app-item-title" href="./voice/">Akagi Voice</a>
+        <p class="app-item-desc">Background voice recording with on-device offline transcription and TXT, SRT, and PDF export.</p>
+        <div class="nav-links">
+          <a href="./voice/">Support</a>
+          <a href="./voice/privacy.html">Privacy Policy</a>
+        </div>
+      </li>
+      <li class="app-item">
+        <a class="app-item-title" href="./decibel/">Akagi Decibel</a>
+        <p class="app-item-desc">Real-time sound level meter with PDF and CSV noise log reports.</p>
+        <div class="nav-links">
+          <a href="./decibel/">Support</a>
+          <a href="./decibel/privacy.html">Privacy Policy</a>
+        </div>
+      </li>
+      <li class="app-item">
+        <a class="app-item-title" href="./metronome/">Akagi Metronome</a>
+        <p class="app-item-desc">Ultra-low-latency metronome, chromatic instrument tuner, and setlist manager.</p>
+        <div class="nav-links">
+          <a href="./metronome/">Support</a>
+          <a href="./metronome/privacy.html">Privacy Policy</a>
+        </div>
+      </li>
+      <li class="app-item">
+        <a class="app-item-title" href="./whitenoise/">Akagi WhiteNoise</a>
+        <p class="app-item-desc">6-layer real-time synthesized white noise and ambient sound mixer with sleep fade timer.</p>
+        <div class="nav-links">
+          <a href="./whitenoise/">Support</a>
+          <a href="./whitenoise/privacy.html">Privacy Policy</a>
+        </div>
+      </li>
+      <li class="app-item">
+        <a class="app-item-title" href="./shift/">Akagi Shift</a>
+        <p class="app-item-desc">Rotating shift work calendar with automatic shift alarms and Apple Calendar export.</p>
+        <div class="nav-links">
+          <a href="./shift/">Support</a>
+          <a href="./shift/privacy.html">Privacy Policy</a>
+        </div>
+      </li>
+      <li class="app-item">
+        <a class="app-item-title" href="./subtitle/">Akagi Subtitle</a>
+        <p class="app-item-desc">Batch millisecond sync shifting, FPS correction, and text encoding repair for SRT and WebVTT subtitles.</p>
+        <div class="nav-links">
+          <a href="./subtitle/">Support</a>
+          <a href="./subtitle/privacy.html">Privacy Policy</a>
+        </div>
+      </li>
+      <li class="app-item">
+        <a class="app-item-title" href="./comic/">Akagi Comic</a>
+        <p class="app-item-desc">Local CBZ, ZIP, and TXT comic and novel reader with automatic double-page splitting and vertical webtoon scroll.</p>
+        <div class="nav-links">
+          <a href="./comic/">Support</a>
+          <a href="./comic/privacy.html">Privacy Policy</a>
+        </div>
+      </li>
+      <li class="app-item">
+        <a class="app-item-title" href="./gif/">Akagi GIF</a>
+        <p class="app-item-desc">Video and photo to GIF conversion with automatic target file size fitting and boomerang loops.</p>
+        <div class="nav-links">
+          <a href="./gif/">Support</a>
+          <a href="./gif/privacy.html">Privacy Policy</a>
+        </div>
+      </li>
+      </ul>
+    </section>
+
+    <hr>
+
+    <section lang="ko">
+      <h1>Akagi Universe iOS 앱 지원</h1>
+      <p class="lead">아카기 시리즈 iOS 앱 고객 지원 및 개인정보 처리방침 안내 페이지입니다.</p>
+      <p><strong>문의:</strong> <a href="mailto:akagiuniverse@gmail.com">akagiuniverse@gmail.com</a></p>
+      <ul class="app-list">
+      <li class="app-item">
+        <a class="app-item-title" href="./mosaic/">아카기 모자이크</a>
+        <p class="app-item-desc">얼굴, 번호판, 개인정보 자동 모자이크 및 EXIF 위치정보 제거</p>
+        <div class="nav-links">
+          <a href="./mosaic/">고객 지원</a>
+          <a href="./mosaic/privacy.html">개인정보 처리방침</a>
+        </div>
+      </li>
+      <li class="app-item">
+        <a class="app-item-title" href="./cleaner/">아카기 클리너</a>
+        <p class="app-item-desc">사진 스와이프 정리, 유사 사진 묶음 및 동영상 오프라인 압축</p>
+        <div class="nav-links">
+          <a href="./cleaner/">고객 지원</a>
+          <a href="./cleaner/privacy.html">개인정보 처리방침</a>
+        </div>
+      </li>
+      <li class="app-item">
+        <a class="app-item-title" href="./pdf/">아카기 PDF</a>
+        <p class="app-item-desc">500페이지 이상 대용량 오프라인 PDF 합치기, 분할, 압축, 영구 마스킹 및 OCR</p>
+        <div class="nav-links">
+          <a href="./pdf/">고객 지원</a>
+          <a href="./pdf/privacy.html">개인정보 처리방침</a>
+        </div>
+      </li>
+      <li class="app-item">
+        <a class="app-item-title" href="./voice/">아카기 보이스</a>
+        <p class="app-item-desc">백그라운드 녹음 및 온디바이스 오프라인 받아쓰기와 TXT, SRT, PDF 내보내기</p>
+        <div class="nav-links">
+          <a href="./voice/">고객 지원</a>
+          <a href="./voice/privacy.html">개인정보 처리방침</a>
+        </div>
+      </li>
+      <li class="app-item">
+        <a class="app-item-title" href="./decibel/">아카기 데시벨</a>
+        <p class="app-item-desc">실시간 소음 측정기 및 층간소음 증빙 PDF, CSV 리포트</p>
+        <div class="nav-links">
+          <a href="./decibel/">고객 지원</a>
+          <a href="./decibel/privacy.html">개인정보 처리방침</a>
+        </div>
+      </li>
+      <li class="app-item">
+        <a class="app-item-title" href="./metronome/">아카기 메트로놈</a>
+        <p class="app-item-desc">초저지연 메트로놈, 크로매틱 악기 튜너 및 세트 리스트</p>
+        <div class="nav-links">
+          <a href="./metronome/">고객 지원</a>
+          <a href="./metronome/privacy.html">개인정보 처리방침</a>
+        </div>
+      </li>
+      <li class="app-item">
+        <a class="app-item-title" href="./whitenoise/">아카기 화이트노이즈</a>
+        <p class="app-item-desc">6레이어 실시간 합성 백색소음, 환경음 믹서 및 취침 타이머</p>
+        <div class="nav-links">
+          <a href="./whitenoise/">고객 지원</a>
+          <a href="./whitenoise/privacy.html">개인정보 처리방침</a>
+        </div>
+      </li>
+      <li class="app-item">
+        <a class="app-item-title" href="./shift/">아카기 교대달력</a>
+        <p class="app-item-desc">3교대, 격일 근무 달력, 자동 알람 및 애플 캘린더 내보내기</p>
+        <div class="nav-links">
+          <a href="./shift/">고객 지원</a>
+          <a href="./shift/privacy.html">개인정보 처리방침</a>
+        </div>
+      </li>
+      <li class="app-item">
+        <a class="app-item-title" href="./subtitle/">아카기 자막</a>
+        <p class="app-item-desc">SRT, WebVTT 밀리초 일괄 싱크 이동, FPS 보정 및 인코딩 복구</p>
+        <div class="nav-links">
+          <a href="./subtitle/">고객 지원</a>
+          <a href="./subtitle/privacy.html">개인정보 처리방침</a>
+        </div>
+      </li>
+      <li class="app-item">
+        <a class="app-item-title" href="./comic/">아카기 코믹</a>
+        <p class="app-item-desc">CBZ, ZIP, TXT 로컬 만화 및 소설 뷰어, 양면 자동 분할 및 웹툰 스크롤</p>
+        <div class="nav-links">
+          <a href="./comic/">고객 지원</a>
+          <a href="./comic/privacy.html">개인정보 처리방침</a>
+        </div>
+      </li>
+      <li class="app-item">
+        <a class="app-item-title" href="./gif/">아카기 GIF</a>
+        <p class="app-item-desc">동영상과 사진 GIF 변환, 목표 용량 자동 맞춤 및 부메랑 루프</p>
+        <div class="nav-links">
+          <a href="./gif/">고객 지원</a>
+          <a href="./gif/privacy.html">개인정보 처리방침</a>
+        </div>
+      </li>
+      </ul>
+    </section>
+    </main>
+
+    <footer class="site-footer" id="site-footer">© 2026 Akagi Universe</footer>
+  </div>
+  <script defer src="./assets/i18n.js"></script>
 </body>
 </html>

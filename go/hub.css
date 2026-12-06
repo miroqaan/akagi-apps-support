@@ -181,6 +181,10 @@ html, body {
   border-radius: 6px;
 }
 
+.app-region[hidden] {
+  display: none;
+}
+
 .app-cta {
   flex-shrink: 0;
   background: var(--cta-bg);
